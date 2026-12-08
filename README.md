@@ -224,29 +224,9 @@ _[Generates a complete RTI application with proper format and sections]_
 
 ---
 
-## 🧪 Model Performance
+## 🧪 Evaluation
 
-| Task | Metric | Score |
-|------|--------|-------|
-| **Intent Classification** | Accuracy | 94.2% |
-| **Entity Extraction** | F1-Score | 91.8% |
-| **Hindi ASR** | WER | 12.3% |
-| **Complaint Quality** | Human Eval | 4.2/5.0 |
-| **Legal Accuracy** | Expert Review | 88% correct |
-
----
-
-## 🌍 Multilingual Performance
-
-Tested with 500 voice samples per language:
-
-| Language | ASR WER | Intent Accuracy | User Satisfaction |
-|----------|---------|-----------------|-------------------|
-| Hindi | 12.3% | 94% | 4.3/5 |
-| English (Indian) | 8.7% | 96% | 4.5/5 |
-| Tamil | 15.1% | 91% | 4.1/5 |
-| Telugu | 16.2% | 90% | 4.0/5 |
-| Bengali | 14.5% | 92% | 4.2/5 |
+No evaluation results are committed to this repository, so no accuracy, WER or satisfaction figures are published here. Earlier versions of this README listed such figures; they had no supporting data or scripts and were removed. Backend unit tests live under `chakravyuha/backend/tests/`.
 
 ---
 
@@ -299,7 +279,6 @@ MIT License - see [LICENSE](LICENSE)
 
 - GitHub: [@muhammedsayeedurrahman](https://github.com/muhammedsayeedurrahman)
 - Email: muhammedsayeedurrahman@gmail.com
-- LinkedIn: [Your Profile]
 
 ---
 
